@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICETAI 2025 | NMIMS Hyderabad | IEEE Student Branch</title>
+  <meta name="description" content="International Conference on Emerging Technologies & Artificial Intelligence — IEEE Student Branch, NMIMS Hyderabad" />
+
+  <!-- Premium Fonts: Cormorant Garant (display) + Figtree (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Figtree:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== CURSOR FOLLOWER ===== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ===== LOADER ===== -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-ieee">IEEE</span>
+        <span class="loader-conf">ICETAI</span>
+      </div>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <span class="loader-text">Loading Conference Portal…</span>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="index.html" class="nav-logo">
+        <div class="logo-ieee-pill">
+          <span>IEEE</span>
+        </div>
+        <div class="logo-divider"></div>
+        <div class="logo-text-block">
+          <span class="logo-conf">ICETAI</span>
+          <span class="logo-year">'25 · NMIMS HYD</span>
+        </div>
+      </a>
+
+      <!-- Nav Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"      class="nav-link active">Home</a></li>
+        <li><a href="about.html"     class="nav-link">About</a></li>
+        <li><a href="cfp.html"       class="nav-link">Call for Papers</a></li>
+        <li><a href="committee.html" class="nav-link">Committee</a></li>
+        <li><a href="sponsors.html"  class="nav-link">Sponsors</a></li>
+        <li><a href="contact.html"   class="nav-link">Contact</a></li>
+        <li>
+          <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+            <i class="fas fa-moon" id="themeIcon"></i>
+          </button>
+        </li>
+        <li>
+          <a href="#register" class="nav-cta">
+            <span>Register</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </li>
+      </ul>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Progress bar -->
+    <div class="nav-progress" id="navProgress"></div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <!-- Canvas for particle field -->
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+
+    <!-- Radial glow layers -->
+    <div class="hero-glow g1"></div>
+    <div class="hero-glow g2"></div>
+    <div class="hero-glow g3"></div>
+
+    <!-- Grid overlay -->
+    <div class="hero-grid-lines"></div>
+
+    <div class="hero-inner">
+      <!-- Top badge row -->
+      <div class="hero-badges animate-in" style="--d:0.1s">
+        <div class="badge-pill pill-gold">
+          <i class="fas fa-university"></i>
+          NMIMS Hyderabad
+        </div>
+        <div class="badge-pill pill-blue">
+          <i class="fas fa-microchip"></i>
+          IEEE Student Branch
+        </div>
+        <div class="badge-pill pill-outline">
+          <i class="fas fa-certificate"></i>
+          IEEE Xplore Indexed
+        </div>
+      </div>
+
+      <!-- Main title -->
+      <div class="hero-title-block animate-in" style="--d:0.25s">
+        <p class="hero-eyebrow">International Conference on</p>
+        <h1 class="hero-h1">
+          <span class="h1-line1">Emerging Technologies</span>
+          <span class="h1-amp">&amp;</span>
+          <span class="h1-line2">Artificial Intelligence</span>
+        </h1>
+        <div class="conf-id-bar">
+          <span class="conf-id">ICETAI — 2025</span>
+          <span class="conf-sep">|</span>
+          <span class="conf-edition">Inaugural Edition</span>
+        </div>
+      </div>
+
+      <!-- Meta strip -->
+      <div class="hero-meta animate-in" style="--d:0.4s">
+        <div class="meta-chip">
+          <div class="chip-icon"><i class="fas fa-calendar-alt"></i></div>
+          <div>
+            <span class="chip-label">Date</span>
+            <span class="chip-val">December 5–7, 2025</span>
+          </div>
+        </div>
+        <div class="meta-dot"></div>
+        <div class="meta-chip">
+          <div class="chip-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <span class="chip-label">Venue</span>
+            <span class="chip-val">NMIMS Campus, Hyderabad</span>
+          </div>
+        </div>
+        <div class="meta-dot"></div>
+        <div class="meta-chip">
+          <div class="chip-icon"><i class="fas fa-globe"></i></div>
+          <div>
+            <span class="chip-label">Proceedings</span>
+            <span class="chip-val">IEEE Xplore Digital Library</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA buttons -->
+      <div class="hero-cta animate-in" style="--d:0.55s">
+        <a href="#register" class="btn-gold">
+          <span class="btn-shimmer"></span>
+          <i class="fas fa-pencil-alt"></i>
+          <span>Register Now</span>
+        </a>
+        <a href="cfp.html" class="btn-ghost">
+          <span>Submit Paper</span>
+          <i class="fas fa-file-arrow-up"></i>
+        </a>
+        <a href="about.html" class="btn-text-link">
+          Learn More <i class="fas fa-chevron-right"></i>
+        </a>
+      </div>
+
+      <!-- Countdown -->
+      <div class="countdown-block animate-in" style="--d:0.7s">
+        <div class="countdown-header">
+          <div class="cd-pulse"></div>
+          <span>Conference begins in</span>
+        </div>
+        <div class="countdown-units" id="countdown">
+          <div class="cd-unit">
+            <div class="cd-card">
+              <span id="days">000</span>
+            </div>
+            <span class="cd-label">Days</span>
+          </div>
+          <div class="cd-sep">:</div>
+          <div class="cd-unit">
+            <div class="cd-card">
+              <span id="hours">00</span>
+            </div>
+            <span class="cd-label">Hours</span>
+          </div>
+          <div class="cd-sep">:</div>
+          <div class="cd-unit">
+            <div class="cd-card">
+              <span id="minutes">00</span>
+            </div>
+            <span class="cd-label">Mins</span>
+          </div>
+          <div class="cd-sep">:</div>
+          <div class="cd-unit">
+            <div class="cd-card">
+              <span id="seconds">00</span>
+            </div>
+            <span class="cd-label">Secs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll cue -->
+    <div class="scroll-cue">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===== STATS BAND ===== -->
+  <div class="stats-band">
+    <div class="stats-inner">
+      <div class="stat scroll-reveal">
+        <span class="stat-n" data-target="500">0</span><span class="stat-s">+</span>
+        <span class="stat-l">Expected Delegates</span>
+      </div>
+      <div class="band-div"></div>
+      <div class="stat scroll-reveal delay-1">
+        <span class="stat-n" data-target="12">0</span><span class="stat-s"></span>
+        <span class="stat-l">Technical Tracks</span>
+      </div>
+      <div class="band-div"></div>
+      <div class="stat scroll-reveal delay-2">
+        <span class="stat-n" data-target="45">0</span><span class="stat-s">+</span>
+        <span class="stat-l">Expert Speakers</span>
+      </div>
+      <div class="band-div"></div>
+      <div class="stat scroll-reveal delay-3">
+        <span class="stat-n" data-target="30">0</span><span class="stat-s">+</span>
+        <span class="stat-l">Nations Represented</span>
+      </div>
+      <div class="band-div"></div>
+      <div class="stat scroll-reveal delay-4">
+        <span class="stat-n" data-target="3">0</span><span class="stat-s"></span>
+        <span class="stat-l">Days of Innovation</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section-pad bg-base" id="about">
+    <div class="container">
+      <div class="two-col-layout gap-xl align-center">
+        <div class="scroll-reveal">
+          <span class="eyebrow-tag">About the Conference</span>
+          <h2 class="section-h">A World-Class Platform for <em>Research & Innovation</em></h2>
+          <p class="body-text">ICETAI 2025 is the flagship international conference of the IEEE Student Branch at SVKM's NMIMS Hyderabad, bringing together researchers, engineers, and practitioners from across the globe to exchange cutting-edge ideas in AI, computing, and engineering.</p>
+          <p class="body-text">All accepted and presented papers will be submitted for inclusion in the <strong>IEEE Xplore Digital Library</strong>, ensuring maximum global reach and citation impact for your research.</p>
+
+          <div class="feature-list">
+            <div class="feat-row"><i class="fas fa-check-circle"></i><span>Double-blind peer-reviewed submissions</span></div>
+            <div class="feat-row"><i class="fas fa-check-circle"></i><span>International keynote & invited speakers</span></div>
+            <div class="feat-row"><i class="fas fa-check-circle"></i><span>Best Paper Awards across all tracks</span></div>
+            <div class="feat-row"><i class="fas fa-check-circle"></i><span>Pre-conference workshops & tutorials</span></div>
+          </div>
+
+          <a href="about.html" class="btn-ghost inline-flex" style="margin-top:32px;">
+            Explore Conference Details <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="scroll-reveal delay-2">
+          <div class="about-visual-stack">
+            <div class="av-main img-ph">
+              <i class="fas fa-university"></i>
+              <span>NMIMS Hyderabad Campus</span>
+            </div>
+            <div class="av-float-card card-glass">
+              <div class="afc-icon"><i class="fas fa-award"></i></div>
+              <div>
+                <strong>IEEE Indexed</strong>
+                <span>Published on IEEE Xplore</span>
+              </div>
+            </div>
+            <div class="av-float-card card-glass" style="bottom:auto;top:-20px;left:-20px;right:auto;">
+              <div class="afc-icon"><i class="fas fa-globe-asia"></i></div>
+              <div>
+                <strong>30+ Countries</strong>
+                <span>International delegates</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IMPORTANT DATES ===== -->
+  <section class="section-pad bg-alt" id="dates">
+    <div class="container">
+      <div class="section-center scroll-reveal">
+        <span class="eyebrow-tag">Mark Your Calendar</span>
+        <h2 class="section-h">Important <em>Dates</em></h2>
+      </div>
+      <div class="dates-grid">
+        <div class="date-item scroll-reveal">
+          <div class="di-num">01</div>
+          <div class="di-icon"><i class="fas fa-file-upload"></i></div>
+          <div class="di-body">
+            <span class="di-status open">Open Now</span>
+            <h4>Full Paper Submission</h4>
+            <p class="di-date">August 31, 2025</p>
+          </div>
+        </div>
+        <div class="date-item scroll-reveal delay-1">
+          <div class="di-num">02</div>
+          <div class="di-icon"><i class="fas fa-search"></i></div>
+          <div class="di-body">
+            <span class="di-status upcoming">Upcoming</span>
+            <h4>Notification of Acceptance</h4>
+            <p class="di-date">October 10, 2025</p>
+          </div>
+        </div>
+        <div class="date-item scroll-reveal delay-2">
+          <div class="di-num">03</div>
+          <div class="di-icon"><i class="fas fa-camera-retro"></i></div>
+          <div class="di-body">
+            <span class="di-status upcoming">Upcoming</span>
+            <h4>Camera-Ready Submission</h4>
+            <p class="di-date">November 1, 2025</p>
+          </div>
+        </div>
+        <div class="date-item scroll-reveal delay-3">
+          <div class="di-num">04</div>
+          <div class="di-icon"><i class="fas fa-ticket-alt"></i></div>
+          <div class="di-body">
+            <span class="di-status upcoming">Upcoming</span>
+            <h4>Early-Bird Registration Closes</h4>
+            <p class="di-date">November 10, 2025</p>
+          </div>
+        </div>
+        <div class="date-item scroll-reveal delay-4 date-main">
+          <div class="di-num">05</div>
+          <div class="di-icon"><i class="fas fa-star"></i></div>
+          <div class="di-body">
+            <span class="di-status main">Main Event</span>
+            <h4>Conference Days</h4>
+            <p class="di-date">December 5–7, 2025</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRACKS ===== -->
+  <section class="section-pad bg-base" id="tracks">
+    <div class="container">
+      <div class="section-center scroll-reveal">
+        <span class="eyebrow-tag">Scope & Topics</span>
+        <h2 class="section-h">Conference <em>Tracks</em></h2>
+        <p class="section-sub">12 specialized technical tracks covering the full spectrum of emerging technology research.</p>
+      </div>
+      <div class="tracks-grid">
+        <div class="track-card card-glass scroll-reveal">
+          <div class="tc-num">01</div>
+          <div class="tc-icon"><i class="fas fa-brain"></i></div>
+          <h4>Artificial Intelligence & ML</h4>
+          <p>Deep learning, NLP, computer vision, reinforcement learning, AI ethics & fairness.</p>
+        </div>
+        <div class="track-card card-glass scroll-reveal delay-1">
+          <div class="tc-num">02</div>
+          <div class="tc-icon"><i class="fas fa-network-wired"></i></div>
+          <h4>IoT & Embedded Systems</h4>
+          <p>Smart sensors, edge computing, RTOS, low-power design, CPS applications.</p>
+        </div>
+        <div class="track-card card-glass scroll-reveal delay-2">
+          <div class="tc-num">03</div>
+          <div class="tc-icon"><i class="fas fa-shield-alt"></i></div>
+          <h4>Cybersecurity</h4>
+          <p>Network defense, cryptography, zero-trust architecture, digital forensics.</p>
+        </div>
+        <div class="track-card card-glass scroll-reveal delay-3">
+          <div class="tc-num">04</div>
+          <div class="tc-icon"><i class="fas fa-cloud"></i></div>
+          <h4>Cloud & Edge Computing</h4>
+          <p>Serverless, containers, fog computing, distributed microservices architectures.</p>
+        </div>
+        <div class="track-card card-glass scroll-reveal">
+          <div class="tc-num">05</div>
+          <div class="tc-icon"><i class="fas fa-solar-panel"></i></div>
+          <h4>Renewable Energy Systems</h4>
+          <p>Smart grids, solar/wind integration, energy harvesting & storage systems.</p>
+        </div>
+        <div class="track-card card-glass scroll-reveal delay-1">
+          <div class="tc-num">06</div>
+          <div class="tc-icon"><i class="fas fa-robot"></i></div>
+          <h4>Robotics & Automation</h4>
+          <p>Industrial robots, autonomous systems, human-robot interaction, drones.</p>
+        </div>
+        <div class="track-card card-glass scroll-reveal delay-2">
+          <div class="tc-num">07</div>
+          <div class="tc-icon"><i class="fas fa-dna"></i></div>
+          <h4>Biomedical Engineering</h4>
+          <p>Medical imaging, biosensors, health informatics, wearable technologies.</p>
+        </div>
+        <div class="track-card card-glass scroll-reveal delay-3">
+          <div class="tc-num">08</div>
+          <div class="tc-icon"><i class="fas fa-database"></i></div>
+          <h4>Big Data & Analytics</h4>
+          <p>Data mining, Hadoop/Spark, predictive analytics, graph neural networks.</p>
+        </div>
+        <div class="track-card card-glass scroll-reveal">
+          <div class="tc-num">09</div>
+          <div class="tc-icon"><i class="fas fa-satellite"></i></div>
+          <h4>Signal & Image Processing</h4>
+          <p>Radar systems, VLSI design, audio processing, video compression codecs.</p>
+        </div>
+        <div class="track-card card-glass scroll-reveal delay-1">
+          <div class="tc-num">10</div>
+          <div class="tc-icon"><i class="fas fa-vr-cardboard"></i></div>
+          <h4>AR / VR & Metaverse</h4>
+          <p>Extended reality, digital twins, spatial computing, immersive UX design.</p>
+        </div>
+        <div class="track-card card-glass scroll-reveal delay-2">
+          <div class="tc-num">11</div>
+          <div class="tc-icon"><i class="fas fa-microchip"></i></div>
+          <h4>VLSI & Nanoelectronics</h4>
+          <p>SoC design, FinFET, 2D materials, quantum computing hardware.</p>
+        </div>
+        <div class="track-card card-glass scroll-reveal delay-3">
+          <div class="tc-num">12</div>
+          <div class="tc-icon"><i class="fas fa-city"></i></div>
+          <h4>Smart Cities & Infrastructure</h4>
+          <p>Urban computing, intelligent transport systems, e-governance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SPEAKERS ===== -->
+  <section class="section-pad bg-alt" id="speakers">
+    <div class="container">
+      <div class="section-center scroll-reveal">
+        <span class="eyebrow-tag">Distinguished Speakers</span>
+        <h2 class="section-h">Keynote <em>Speakers</em></h2>
+      </div>
+      <div class="speakers-grid">
+        <div class="spk-card card-glass scroll-reveal">
+          <div class="spk-img img-ph small"><i class="fas fa-user-tie"></i></div>
+          <div class="spk-body">
+            <h4>Prof. Arun K. Sharma</h4>
+            <span class="spk-role">Director, IIT Hyderabad</span>
+            <span class="spk-topic"><i class="fas fa-microphone"></i> AI in Healthcare Systems</span>
+            <div class="spk-links">
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fas fa-globe"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="spk-card card-glass scroll-reveal delay-1">
+          <div class="spk-img img-ph small"><i class="fas fa-user-tie"></i></div>
+          <div class="spk-body">
+            <h4>Dr. Priya Nair</h4>
+            <span class="spk-role">Senior Scientist, ISRO</span>
+            <span class="spk-topic"><i class="fas fa-microphone"></i> Edge Computing for Space</span>
+            <div class="spk-links">
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fas fa-globe"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="spk-card card-glass scroll-reveal delay-2">
+          <div class="spk-img img-ph small"><i class="fas fa-user-tie"></i></div>
+          <div class="spk-body">
+            <h4>Dr. Mark Ellison</h4>
+            <span class="spk-role">IEEE Fellow, MIT USA</span>
+            <span class="spk-topic"><i class="fas fa-microphone"></i> Next-Gen Cybersecurity</span>
+            <div class="spk-links">
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fas fa-globe"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="spk-card card-glass scroll-reveal delay-3">
+          <div class="spk-img img-ph small"><i class="fas fa-user-tie"></i></div>
+          <div class="spk-body">
+            <h4>Prof. Li Wei</h4>
+            <span class="spk-role">Tsinghua University, China</span>
+            <span class="spk-topic"><i class="fas fa-microphone"></i> Quantum Computing Frontiers</span>
+            <div class="spk-links">
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fas fa-globe"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HACKATHON ===== -->
+  <section class="section-pad bg-base" id="hackathon">
+    <div class="container">
+      <div class="hack-banner scroll-reveal">
+        <div class="hack-bg-glow"></div>
+        <div class="hack-left">
+          <div class="hack-eyebrow">
+            <span class="live-dot"></span> Featured Side Event
+          </div>
+          <h2 class="hack-title">TechSprint 2025 <br /><em>48-Hour Hackathon</em></h2>
+          <p class="hack-desc">Join 200+ developers and innovators in a 48-hour sprint of coding, designing, and building solutions to real-world challenges — mentored by industry leaders.</p>
+          <div class="hack-stats">
+            <div class="hs-item"><span class="hs-val">₹5L+</span><span class="hs-key">Prize Pool</span></div>
+            <div class="hs-sep"></div>
+            <div class="hs-item"><span class="hs-val">6</span><span class="hs-key">Problem Domains</span></div>
+            <div class="hs-sep"></div>
+            <div class="hs-item"><span class="hs-val">48h</span><span class="hs-key">Duration</span></div>
+          </div>
+          <a href="#register" class="btn-gold" style="margin-top:32px;">
+            <span class="btn-shimmer"></span>
+            <i class="fas fa-bolt"></i>
+            <span>Register for Hackathon</span>
+          </a>
+        </div>
+        <div class="hack-right">
+          <div class="terminal-card">
+            <div class="term-header">
+              <span class="dot r"></span>
+              <span class="dot y"></span>
+              <span class="dot g"></span>
+              <span class="term-title">techsprint_2025.js</span>
+            </div>
+            <div class="term-body">
+              <div class="term-line"><span class="kw">import</span> { <span class="fn">build</span>, <span class="fn">innovate</span> } <span class="kw">from</span> <span class="str">'@nmims/future'</span>;</div>
+              <div class="term-line t2"><span class="cm">// 200+ developers. 48 hours. Infinite ideas.</span></div>
+              <div class="term-line"><span class="kw">const</span> <span class="vr">solution</span> = <span class="kw">await</span> <span class="fn">build</span>({</div>
+              <div class="term-line t2"><span class="vr">team</span>: <span class="str">'3–5 members'</span>,</div>
+              <div class="term-line t2"><span class="vr">prize</span>: <span class="str">'₹5,00,000'</span>,</div>
+              <div class="term-line t2"><span class="vr">fuel</span>: [<span class="str">'coffee'</span>, <span class="str">'passion'</span>],</div>
+              <div class="term-line">});</div>
+              <div class="term-line t3"><span class="fn">innovate</span>(<span class="vr">solution</span>).<span class="fn">deploy</span>();<span class="cursor-blink">_</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SPONSORS ===== -->
+  <section class="section-pad bg-alt" id="sponsors">
+    <div class="container">
+      <div class="section-center scroll-reveal">
+        <span class="eyebrow-tag">Our Partners</span>
+        <h2 class="section-h">Sponsors & <em>Partners</em></h2>
+      </div>
+
+      <div class="sponsor-block scroll-reveal">
+        <div class="spon-tier-label">⭐ Platinum</div>
+        <div class="spon-row">
+          <div class="spon-logo card-glass"><div class="img-ph spon-img"><span>TechCorp India</span></div></div>
+          <div class="spon-logo card-glass"><div class="img-ph spon-img"><span>Infosys BPM</span></div></div>
+        </div>
+      </div>
+
+      <div class="sponsor-block scroll-reveal delay-1">
+        <div class="spon-tier-label gold-tier">🥇 Gold</div>
+        <div class="spon-row">
+          <div class="spon-logo card-glass"><div class="img-ph spon-img sm"><span>Wipro</span></div></div>
+          <div class="spon-logo card-glass"><div class="img-ph spon-img sm"><span>TCS Research</span></div></div>
+          <div class="spon-logo card-glass"><div class="img-ph spon-img sm"><span>HCL Tech</span></div></div>
+        </div>
+      </div>
+
+      <div class="sponsor-block scroll-reveal delay-2">
+        <div class="spon-tier-label silver-tier">🥈 Silver & Media Partners</div>
+        <div class="spon-row" style="flex-wrap:wrap;gap:12px;">
+          <div class="spon-logo card-glass"><div class="img-ph spon-img xs"><span>CDAC</span></div></div>
+          <div class="spon-logo card-glass"><div class="img-ph spon-img xs"><span>DRDO</span></div></div>
+          <div class="spon-logo card-glass"><div class="img-ph spon-img xs"><span>Qualcomm</span></div></div>
+          <div class="spon-logo card-glass"><div class="img-ph spon-img xs"><span>NVIDIA</span></div></div>
+          <div class="spon-logo card-glass"><div class="img-ph spon-img xs"><span>Google India</span></div></div>
+        </div>
+      </div>
+
+      <div class="spon-cta scroll-reveal">
+        <p>Interested in sponsoring ICETAI 2025?</p>
+        <a href="contact.html" class="btn-ghost">Become a Sponsor <i class="fas fa-handshake"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REGISTRATION ===== -->
+  <section class="section-pad bg-base" id="register">
+    <div class="container">
+      <div class="section-center scroll-reveal">
+        <span class="eyebrow-tag">Join ICETAI 2025</span>
+        <h2 class="section-h">Registration <em>Plans</em></h2>
+        <p class="section-sub">Secure your spot before early-bird registration closes on November 10, 2025.</p>
+      </div>
+      <div class="reg-grid">
+        <div class="reg-card card-glass scroll-reveal">
+          <div class="rc-tier">Student</div>
+          <div class="rc-price">₹2,500<span>/delegate</span></div>
+          <ul class="rc-features">
+            <li class="has"><i class="fas fa-check"></i>3-Day Conference Access</li>
+            <li class="has"><i class="fas fa-check"></i>Conference Kit & Badge</li>
+            <li class="has"><i class="fas fa-check"></i>Certificate of Participation</li>
+            <li class="has"><i class="fas fa-check"></i>Lunch & Refreshments</li>
+            <li class="no"><i class="fas fa-times"></i>Workshop Sessions</li>
+          </ul>
+          <a href="#" class="btn-ghost full-w">Register as Student</a>
+        </div>
+
+        <div class="reg-card card-glass featured scroll-reveal delay-1">
+          <div class="rc-best">Most Popular</div>
+          <div class="rc-tier">IEEE Member</div>
+          <div class="rc-price rc-price-gold">₹3,500<span>/delegate</span></div>
+          <ul class="rc-features">
+            <li class="has"><i class="fas fa-check"></i>3-Day Conference Access</li>
+            <li class="has"><i class="fas fa-check"></i>Proceedings + Conference Kit</li>
+            <li class="has"><i class="fas fa-check"></i>Certificate of Participation</li>
+            <li class="has"><i class="fas fa-check"></i>Lunch & Refreshments</li>
+            <li class="has"><i class="fas fa-check"></i>2 Workshop Sessions</li>
+          </ul>
+          <a href="#" class="btn-gold full-w">
+            <span class="btn-shimmer"></span>
+            Register as IEEE Member
+          </a>
+        </div>
+
+        <div class="reg-card card-glass scroll-reveal delay-2">
+          <div class="rc-tier">Industry / Faculty</div>
+          <div class="rc-price">₹5,000<span>/delegate</span></div>
+          <ul class="rc-features">
+            <li class="has"><i class="fas fa-check"></i>3-Day Conference Access</li>
+            <li class="has"><i class="fas fa-check"></i>Full Proceedings (Physical)</li>
+            <li class="has"><i class="fas fa-check"></i>Certificate of Participation</li>
+            <li class="has"><i class="fas fa-check"></i>All Meals Included</li>
+            <li class="has"><i class="fas fa-check"></i>All Workshop Sessions</li>
+          </ul>
+          <a href="#" class="btn-ghost full-w">Register as Professional</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-body">
+      <div class="container footer-grid">
+        <div class="foot-brand">
+          <div class="foot-logo">
+            <div class="logo-ieee-pill"><span>IEEE</span></div>
+            <div class="logo-divider"></div>
+            <div class="logo-text-block">
+              <span class="logo-conf">ICETAI</span>
+              <span class="logo-year">'25 · NMIMS HYD</span>
+            </div>
+          </div>
+          <p>International Conference on Emerging Technologies & Artificial Intelligence, organized by the IEEE Student Branch at SVKM's NMIMS Hyderabad.</p>
+          <div class="foot-socials">
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="foot-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Conference</a></li>
+            <li><a href="cfp.html">Call for Papers</a></li>
+            <li><a href="committee.html">Committee</a></li>
+            <li><a href="sponsors.html">Sponsors</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="foot-col">
+          <h5>Resources</h5>
+          <ul>
+            <li><a href="#">IEEE Paper Template</a></li>
+            <li><a href="#">EasyChair Submission</a></li>
+            <li><a href="#">IEEE Xplore</a></li>
+            <li><a href="#">Visa Support Letter</a></li>
+            <li><a href="#">Travel & Hotels</a></li>
+            <li><a href="#">Code of Conduct</a></li>
+          </ul>
+        </div>
+
+        <div class="foot-contact">
+          <h5>Contact</h5>
+          <div class="fc-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:icetai2025@nmims.edu.in">icetai2025@nmims.edu.in</a>
+          </div>
+          <div class="fc-item">
+            <i class="fas fa-phone"></i>
+            <span>+91 40 6630 7777</span>
+          </div>
+          <div class="fc-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>SVKM's NMIMS Hyderabad,<br />Survey No. 65, Jadcherla,<br />Telangana – 509301</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-base">
+      <div class="container fb-inner">
+        <p>© 2025 ICETAI. Organized by <strong>IEEE Student Branch, SVKM's NMIMS Hyderabad</strong>. All rights reserved.</p>
+        <p>In technical co-sponsorship with <strong>IEEE Hyderabad Section</strong> · Published via <strong>IEEE Xplore</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-top -->
+  <button class="btt-btn" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

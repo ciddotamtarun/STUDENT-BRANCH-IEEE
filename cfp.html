@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Call for Papers – ICETAI 2025 | NMIMS Hyderabad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Figtree:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .inner-hero { padding: 160px 28px 80px; text-align: center; position: relative; overflow: hidden; background: var(--bg); }
+    .inner-hero .g { position:absolute;border-radius:50%;filter:blur(100px);pointer-events:none; }
+    .inner-hero .g1 { width:500px;height:500px;background:radial-gradient(circle,rgba(200,150,62,0.1),transparent);top:-200px;left:-150px; }
+    .inner-hero .g2 { width:400px;height:400px;background:radial-gradient(circle,rgba(26,143,255,0.07),transparent);bottom:-100px;right:-100px; }
+    .inner-page-title { font-family:var(--font-display);font-size:clamp(2.8rem,6vw,4.5rem);font-weight:700;line-height:1.1;margin-bottom:16px; }
+    .inner-page-title em { font-style:italic;background:var(--grad-gold);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text; }
+    .breadcrumb { display:flex;align-items:center;justify-content:center;gap:8px;font-size:0.78rem;color:var(--text-3);margin-bottom:20px; }
+    .breadcrumb a { color:var(--gold); } .breadcrumb span { opacity:0.4; }
+
+    .steps-grid { display:grid;grid-template-columns:repeat(4,1fr);gap:20px; }
+    .step-c { padding:30px 24px;text-align:center; }
+    .step-n { font-family:var(--font-display);font-size:3.5rem;font-weight:700;line-height:1;background:var(--grad-gold);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:14px; }
+    .step-c h4 { font-family:var(--font-display);font-size:1.05rem;font-weight:700;margin-bottom:8px; }
+    .step-c p { font-size:0.82rem;color:var(--text-2); }
+
+    .guide-item { display:flex;gap:16px;align-items:flex-start;padding:22px 24px;margin-bottom:16px; }
+    .gi-icon { width:44px;height:44px;border-radius:12px;background:rgba(200,150,62,0.1);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:1rem;flex-shrink:0; }
+    .gi-body strong { display:block;font-size:0.92rem;margin-bottom:4px; }
+    .gi-body p { font-size:0.82rem;color:var(--text-2);margin:0; }
+
+    .topics-grid { display:grid;grid-template-columns:1fr 1fr;gap:40px; }
+    .tg-col h4 { font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--gold);margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--bord-gold); }
+    .tg-col ul { display:flex;flex-direction:column;gap:10px; }
+    .tg-col ul li { display:flex;gap:10px;font-size:0.86rem;color:var(--text-2); }
+    .tg-col ul li::before { content:'▸';color:var(--gold);flex-shrink:0; }
+
+    .submit-box { text-align:center;padding:64px;border-radius:var(--r-xl);background:var(--glass);border:1px solid var(--bord-gold);backdrop-filter:blur(24px); }
+    .submit-box h2 { font-family:var(--font-display);font-size:2.4rem;font-weight:700;margin-bottom:12px; }
+    .submit-box p { color:var(--text-2);margin-bottom:36px; }
+    .cta-row { display:flex;gap:14px;justify-content:center;flex-wrap:wrap; }
+
+    @media(max-width:768px){ .steps-grid{grid-template-columns:1fr 1fr;} .topics-grid{grid-template-columns:1fr;} }
+    @media(max-width:480px){ .steps-grid{grid-template-columns:1fr;} .submit-box{padding:36px 24px;} }
+  </style>
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-ieee-pill"><span>IEEE</span></div>
+        <div class="logo-divider"></div>
+        <div class="logo-text-block"><span class="logo-conf">ICETAI</span><span class="logo-year">'25 · NMIMS HYD</span></div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html"     class="nav-link">Home</a></li>
+        <li><a href="about.html"     class="nav-link">About</a></li>
+        <li><a href="cfp.html"       class="nav-link active">Call for Papers</a></li>
+        <li><a href="committee.html" class="nav-link">Committee</a></li>
+        <li><a href="sponsors.html"  class="nav-link">Sponsors</a></li>
+        <li><a href="contact.html"   class="nav-link">Contact</a></li>
+        <li><button class="theme-btn" id="themeToggle"><i class="fas fa-moon" id="themeIcon"></i></button></li>
+        <li><a href="index.html#register" class="nav-cta"><span>Register</span><i class="fas fa-arrow-right"></i></a></li>
+      </ul>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+    <div class="nav-progress" id="navProgress"></div>
+  </nav>
+
+  <section class="inner-hero">
+    <div class="g g1"></div><div class="g g2"></div>
+    <div style="position:relative;z-index:1;">
+      <div class="breadcrumb animate-in" style="--d:0.05s"><a href="index.html">Home</a><span>/</span>Call for Papers</div>
+      <div class="eyebrow-tag animate-in" style="--d:0.1s"><i class="fas fa-file-alt"></i> CFP – ICETAI 2025</div>
+      <h1 class="inner-page-title animate-in" style="--d:0.2s">Call for <em>Papers</em></h1>
+      <p class="animate-in" style="color:var(--text-2);max-width:580px;margin:16px auto 0;font-size:1.05rem;--d:0.3s">Submit your original research. All accepted papers published on <strong style="color:var(--gold);">IEEE Xplore</strong>.</p>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section class="section-pad bg-base">
+    <div class="container">
+      <div class="section-center scroll-reveal"><span class="eyebrow-tag">How to Submit</span><h2 class="section-h">Submission <em>Process</em></h2></div>
+      <div class="steps-grid">
+        <div class="step-c card-glass scroll-reveal"><div class="step-n">01</div><h4>Prepare Manuscript</h4><p>Download the IEEE two-column template and format your paper (4–6 pages).</p></div>
+        <div class="step-c card-glass scroll-reveal delay-1"><div class="step-n">02</div><h4>Check Plagiarism</h4><p>Similarity index must be ≤15% (excluding references). Use iThenticate or Turnitin.</p></div>
+        <div class="step-c card-glass scroll-reveal delay-2"><div class="step-n">03</div><h4>Submit via EasyChair</h4><p>Upload your blinded PDF on EasyChair and select the appropriate track.</p></div>
+        <div class="step-c card-glass scroll-reveal delay-3"><div class="step-n">04</div><h4>Await Decision</h4><p>Double-blind peer review results by October 10, 2025. Camera ready by November 1.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDELINES -->
+  <section class="section-pad bg-alt">
+    <div class="container">
+      <div class="section-center scroll-reveal"><span class="eyebrow-tag">Instructions for Authors</span><h2 class="section-h">Author <em>Guidelines</em></h2></div>
+      <div style="max-width:800px;margin:0 auto;" class="scroll-reveal">
+        <div class="guide-item card-glass"><div class="gi-icon"><i class="fas fa-file-word"></i></div><div class="gi-body"><strong>Paper Format</strong><p>IEEE two-column format, A4 size, Times New Roman 10pt. Maximum 6 pages including references. Extra pages charged at ₹500/page up to 2 extra pages.</p></div></div>
+        <div class="guide-item card-glass"><div class="gi-icon"><i class="fas fa-user-secret"></i></div><div class="gi-body"><strong>Double-Blind Review</strong><p>Remove all author names, affiliations, acknowledgements, and self-identifying citations from the submitted manuscript. Non-anonymized papers will be desk-rejected.</p></div></div>
+        <div class="guide-item card-glass"><div class="gi-icon"><i class="fas fa-language"></i></div><div class="gi-body"><strong>Language</strong><p>All submissions must be in English. Thoroughly proofread for grammar, spelling, and technical accuracy.</p></div></div>
+        <div class="guide-item card-glass"><div class="gi-icon"><i class="fas fa-shield-alt"></i></div><div class="gi-body"><strong>Originality Policy</strong><p>Only original, unpublished work not currently under review at any other venue is accepted. Concurrent submissions will be rejected.</p></div></div>
+        <div class="guide-item card-glass"><div class="gi-icon"><i class="fas fa-chalkboard-teacher"></i></div><div class="gi-body"><strong>Presentation Requirement</strong><p>At least one author of each accepted paper must register at the full rate and present in person. Non-presented papers will be excluded from IEEE Xplore.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section class="section-pad bg-base">
+    <div class="container">
+      <div class="section-center scroll-reveal"><span class="eyebrow-tag">Scope</span><h2 class="section-h">Topics of <em>Interest</em></h2></div>
+      <div class="topics-grid scroll-reveal">
+        <div class="tg-col">
+          <h4><i class="fas fa-microchip" style="margin-right:8px;"></i>Engineering & Systems</h4>
+          <ul>
+            <li>Artificial Intelligence & Deep Learning</li>
+            <li>Internet of Things & Smart Systems</li>
+            <li>VLSI Design & Nanoelectronics</li>
+            <li>Signal, Image & Video Processing</li>
+            <li>Wireless & Optical Communication</li>
+            <li>Robotics, Control & Automation</li>
+            <li>Power Electronics & Renewable Energy</li>
+            <li>Embedded & Real-Time Systems</li>
+          </ul>
+        </div>
+        <div class="tg-col">
+          <h4><i class="fas fa-laptop-code" style="margin-right:8px;"></i>Computing & Data</h4>
+          <ul>
+            <li>Cloud, Edge & Fog Computing</li>
+            <li>Cybersecurity & Cryptography</li>
+            <li>Big Data Analytics & Visualization</li>
+            <li>Blockchain & Distributed Systems</li>
+            <li>Natural Language Processing</li>
+            <li>Augmented & Virtual Reality</li>
+            <li>Biomedical Engineering & Health IT</li>
+            <li>Smart Cities & Urban Computing</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBMIT CTA -->
+  <section class="section-pad bg-alt">
+    <div class="container">
+      <div class="submit-box scroll-reveal">
+        <div class="eyebrow-tag" style="margin-bottom:16px;"><i class="fas fa-rocket"></i> Submission Deadline: August 31, 2025</div>
+        <h2>Ready to <em style="font-style:italic;background:var(--grad-gold);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Submit?</em></h2>
+        <p>Upload your manuscript via EasyChair. Ensure it follows IEEE format and is properly anonymized.</p>
+        <div class="cta-row">
+          <a href="#" class="btn-gold"><span class="btn-shimmer"></span><i class="fas fa-upload"></i><span>Submit on EasyChair</span></a>
+          <a href="#" class="btn-ghost">Download IEEE Template <i class="fas fa-download"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-base" style="border-top:1px solid var(--border);">
+      <div class="container fb-inner">
+        <p>© 2025 ICETAI. Organized by <strong>IEEE Student Branch, SVKM's NMIMS Hyderabad</strong>. All rights reserved.</p>
+        <p>In technical co-sponsorship with <strong>IEEE Hyderabad Section</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="btt-btn" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
